@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Krishna Soni · Developer & Content Creator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf3dc;--ink:#1d1a16;--card:#fffaf0;--y:#f4b630;--r:#e5533d;--t:#1fa8a0;--p:#f58bb0;--b:#4a5bd8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1a2b;--ink:#fdf3dc;--card:#2a2540;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1e1a2b;--ink:#fdf3dc;--card:#2a2540;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.55;background-image:radial-gradient(var(--ink) 1px,transparent 1px);background-size:22px 22px;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.93;z-index:-1}
+h1,h2,h3{font-family:Righteous,'Trebuchet MS',sans-serif;font-weight:400;margin:0;letter-spacing:.5px}
+.w{max-width:960px;margin:auto;padding:0 18px}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:13px;border:2.5px solid var(--ink);padding:4px 12px;border-radius:99px;background:var(--card)}
+nav a:hover{background:var(--y);color:#1d1a16}
+.hero{background:var(--y);color:#1d1a16;border:3px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ink);padding:30px 24px;margin:8px 0 40px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(40px,10vw,84px);line-height:1}
+.hero .tag{display:inline-block;background:#1d1a16;color:var(--y);padding:3px 12px;font-weight:700;letter-spacing:2px;font-size:12px;margin-bottom:12px}
+.hero p{max-width:560px;font-size:17px;font-weight:500}
+.stripes{display:flex;height:14px;margin-top:20px;border:3px solid #1d1a16}.stripes i{flex:1}
+.circle{position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:var(--r);border:3px solid #1d1a16;opacity:.9}
+.circle.b{right:60px;top:auto;bottom:-70px;width:120px;height:120px;background:var(--t)}
+h2{font-size:30px;margin:44px 0 16px;display:inline-block;background:var(--r);color:#fff;padding:2px 16px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transform:rotate(-1.5deg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink);padding:16px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card small{opacity:.75;font-weight:500}
+.tool{text-align:center}.tool b{display:block;margin-top:8px}
+.logo{width:64px;height:64px;margin:auto;border-radius:16px;border:3px solid var(--ink);display:grid;place-items:center;font-family:Righteous,sans-serif;font-size:26px;color:#fff}
+.logo svg{width:40px;height:40px}
+.chip{display:inline-block;border:2.5px solid var(--ink);border-radius:99px;padding:2px 11px;margin:3px 3px 0 0;font-size:13px;font-weight:700;background:var(--p);color:#1d1a16}
+.chip.t{background:var(--t)}.chip.y{background:var(--y)}.chip.b{background:var(--b);color:#fff}
+.anim{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.ball{width:46px;height:46px;border-radius:50%;background:var(--r);border:3px solid var(--ink);animation:bounce 1.1s ease-in-out infinite alternate}
+@keyframes bounce{from{transform:translateY(0) scaleY(.85)}to{transform:translateY(-34px) scaleY(1.05)}}
+@media (prefers-reduced-motion:reduce){.ball{animation:none}}
+ul{padding-left:18px;margin:8px 0 0}li{margin:4px 0}
+a{color:inherit}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tl{border-left:5px solid var(--ink);padding-left:16px;margin-left:6px}
+.tl .card{margin-bottom:16px;position:relative}.tl .card::before{content:"";position:absolute;left:-30px;top:20px;width:18px;height:18px;border-radius:50%;background:var(--y);border:3px solid var(--ink)}
+.contact{background:var(--t);color:#1d1a16}.contact a{font-weight:700}
+footer{text-align:center;padding:30px 0 40px;font-weight:700;font-size:13px}
+</style></head><body><div class="w">
+<nav><a href="#about">About</a><a href="#creator">Creator</a><a href="#dev">Dev</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+
+<header class="hero"><div class="circle"></div><div class="circle b"></div>
+<span class="tag">FULL-STACK DEVELOPER × CONTENT CREATOR</span>
+<h1>Krishna Soni</h1>
+<p>I ship complete products, from Firestore schema to live domain, and I make them look and move like they’re worth watching.</p>
+<div class="stripes"><i style="background:#e5533d"></i><i style="background:#f58bb0"></i><i style="background:#1fa8a0"></i><i style="background:#4a5bd8"></i><i style="background:#1d1a16"></i></div></header>
+
+<section id="about"><h2>About Me</h2>
+<div class="card"><p>Final-year BCA student and full-stack web developer who builds and ships complete products: responsive front ends, authenticated real-time backends and live deployments. I launched <b>ConfessWala</b>, an anonymous community platform on Firebase Auth and Firestore, and <b>PersonaSnap</b>, a gamified Three.js quiz platform. Strong in JavaScript, NoSQL data modelling and DSA in C++, fluent in AI-assisted development, and a creator who edits, designs and animates. Seeking a full-stack developer role or internship.</p></div></section>
+
+<section id="creator"><h2>Creator Toolkit</h2>
+<div class="grid">
+<div class="card tool"><div class="logo" style="background:linear-gradient(135deg,#00c4cc,#7d2ae8)">C</div><b>Canva</b><small>Designs & thumbnails</small></div>
+<div class="card tool"><div class="logo" style="background:#000"><svg viewBox="0 0 40 40"><path d="M6 14l16 6M6 26l16-6" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M24 8l10 12-10 12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>CapCut</b><small>Short-form editing</small></div>
+<div class="card tool"><div class="logo" style="background:#e5232b">K</div><b>KineMaster</b><small>Mobile video editing</small></div>
+<div class="card tool"><div class="logo" style="background:#00005b;color:#9999ff">Pr</div><b>Premiere Pro</b><small>Pro video editing</small></div>
+<div class="card tool"><div class="logo" style="background:#00005b;color:#d291ff">Ae</div><b>After Effects</b><small>Motion & VFX</small></div>
+<div class="card tool"><div class="logo" style="background:#1d1a16;color:#f4b630">Dv</div><b>DaVinci Resolve</b><small>Colour & edit</small></div>
+</div>
+<p style="margin-top:14px"><span class="chip y">Video editing</span><span class="chip">Thumbnails</span><span class="chip t">Reels & Shorts</span><span class="chip b">Colour grading</span><span class="chip y">Storytelling</span></p>
+
+<h2 style="background:var(--b)">Animation</h2>
+<div class="grid">
+<div class="card tool"><div class="logo" style="background:#1fa8a0">Sf</div><b>Synfig Studio</b><small>2D vector animation</small></div>
+<div class="card tool"><div class="logo" style="background:#b1130a;color:#fff">Fl</div><b>Flash / Animate</b><small>Frame-by-frame & tweens</small></div>
+<div class="card"><div class="anim"><div class="ball"></div><div><h3>Minor subject</h3><small>Animation studied alongside my degree: keyframes, tweening, timing and squash-and-stretch.</small></div></div></div>
+</div></section>
+
+<section id="dev"><h2>Developer Skills</h2>
+<div class="grid">
+<div class="card"><h3>Frontend</h3><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Bootstrap 5</span><span class="chip">Three.js</span></div>
+<div class="card"><h3>Backend & Data</h3><span class="chip t">Firebase Auth</span><span class="chip t">Firestore</span><span class="chip t">SQL</span><span class="chip t">MS Access</span></div>
+<div class="card"><h3>Languages</h3><span class="chip y">C</span><span class="chip y">C++</span><span class="chip y">Java</span><span class="chip y">DSA</span><span class="chip y">OOP</span></div>
+<div class="card"><h3>Tools & AI</h3><span class="chip b">Git</span><span class="chip b">GitHub</span><span class="chip b">Vercel</span><span class="chip b">Railway</span><span class="chip b">Claude</span><span class="chip b">ChatGPT</span></div>
+</div></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>ConfessWala</h3><small>2025 · JavaScript · Firebase Auth · Firestore · Vercel</small><ul><li>Live platform with real users, Google Sign-In and real-time snapshot listeners.</li><li>Privacy-preserving schema separating posts from author identity; gated admin dashboard.</li><li>Atomic transactions, XSS sanitising, Instagram Story sharing.</li></ul><p><a href="https://confeswala.in">confeswala.in ↗</a></p></div>
+<div class="card"><h3>PersonaSnap</h3><small>JavaScript · Three.js</small><ul><li>Gamified personality quiz with Three.js animations and an XP levelling system.</li></ul><p><a href="https://personasnap.com">personasnap.com ↗</a></p></div>
+<div class="card"><h3>CW Expenses</h3><small>JavaScript · Firestore</small><ul><li>Shared expense tracker for a four-person team: sync, settlement suggestions, PDF export.</li></ul></div>
+<div class="card"><h3>Rise to One Percent</h3><small>2025 · HTML5 · CSS3 · JS · GitHub Pages</small><ul><li>Responsive browser game built with AI-assisted workflows.</li></ul></div>
+</div></section>
+
+<section id="journey"><h2>Journey</h2>
+<div class="tl">
+<div class="card"><div class="row"><h3>Call Quality Auditor · Pacifica Real Estate</h3><small>2025 – 2026 · Freelance</small></div><ul><li>Audited 100+ sales calls against communication and compliance standards; wrote structured feedback reports.</li></ul></div>
+<div class="card"><div class="row"><h3>Web Development Trainee · Virtual Coders</h3><small>2024 · 3 months</small></div><ul><li>Front-end training in HTML, CSS and Bootstrap 5; built responsive layouts and UI components.</li></ul></div>
+<div class="card"><h3>Leadership & Creative</h3><ul><li><b>Team TOXA, 2024–25:</b> managed cash flow and accounting for two student events totalling ₹5–7 lakh.</li><li><b>Vantara, Jan 2026:</b> coordinated crowd flow for an 8-day event, about 500 attendees a day.</li><li><b>Short film director, Dec 2024:</b> led cast and crew from script to final cut; also performs in theatre and mime.</li></ul></div>
+</div>
+<h2 style="background:var(--t);color:#1d1a16">Education</h2>
+<div class="grid">
+<div class="card"><h3>BCA</h3>St. Xavier’s College, Ahmedabad<br><small>2024 – Present · Final year</small></div>
+<div class="card"><h3>HSC · Science</h3>St. John’s English Medium School<br><small>2024 · 85%</small></div>
+<div class="card"><h3>SSC</h3>St. John’s English Medium School<br><small>2022 · 68%</small></div>
+</div></section>
+
+<section id="contact"><h2 style="background:var(--p);color:#1d1a16">Let’s Talk</h2>
+<div class="card contact"><h3>Krishna Soni</h3><ul style="list-style:none;padding:0"><li>📞 <a href="tel:+918200162433">+91 82001 62433</a></li><li>✉️ <a href="mailto:soniikrishna033@gmail.com">soniikrishna033@gmail.com</a></li><li>📍 Ahmedabad, Gujarat</li><li>🔗 <a href="https://confeswala.in">confeswala.in</a> · <a href="https://personasnap.com">personasnap.com</a></li></ul></div></section>
+<footer>★ Built with code, colour and a little chaos ★</footer>
+</div></body></html>
